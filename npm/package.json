@@ -1,0 +1,26 @@
+{
+  "name": "toolmiss",
+  "version": "0.0.1",
+  "description": "Measure how often an AI agent misses the right tool.",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "README.md"
+  ],
+  "keywords": [
+    "llm",
+    "agents",
+    "tool-calling",
+    "mcp",
+    "evals"
+  ],
+  "author": "Fuat Sezer",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fuatsezer/toolmiss.git"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
